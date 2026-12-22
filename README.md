@@ -1,2 +1,2 @@
 # School-not very fun 
-<math.md>
+[math](math.html)
